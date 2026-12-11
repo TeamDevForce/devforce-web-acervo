@@ -1,0 +1,124 @@
+.category {
+  margin-top: 40px;
+}
+
+.category__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.category__heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category__heading h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+}
+
+.category__badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+}
+
+.category__badge--red {
+  background: var(--badge-red-bg);
+  color: var(--badge-red);
+}
+
+.category__badge--blue {
+  background: var(--badge-blue-bg);
+  color: var(--badge-blue);
+}
+
+.category__badge--green {
+  background: var(--badge-green-bg);
+  color: var(--badge-green);
+}
+
+.category__description {
+  margin: 4px 0 0;
+  color: var(--text-soft);
+  font-size: var(--fs-small);
+}
+
+.category__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category__all {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 6px;
+  color: var(--text);
+  font-size: var(--fs-small);
+  text-decoration: none;
+}
+
+.category__all:hover {
+  text-decoration: underline;
+}
+
+.category__nav {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.category__nav:hover {
+  background: var(--surface-muted);
+}
+
+.category__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * 12px) / 5);
+  gap: 12px;
+  padding-bottom: 4px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.category__track::-webkit-scrollbar {
+  display: none;
+}
+
+.category__track > * {
+  scroll-snap-align: start;
+}
+
+@media (max-width: 1024px) {
+  .category__track {
+    grid-auto-columns: calc((100% - 2 * 12px) / 3);
+  }
+}
+
+@media (max-width: 640px) {
+  .category__track {
+    grid-auto-columns: calc((100% - 12px) / 2);
+  }
+
+  .category__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

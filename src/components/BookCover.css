@@ -1,0 +1,43 @@
+.cover {
+  position: relative;
+  display: flex;
+  aspect-ratio: 4 / 4.6;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--cover-bg);
+}
+
+.cover__spine {
+  width: 7px;
+  flex-shrink: 0;
+  background: var(--cover-spine);
+}
+
+.cover__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 14px 12px;
+}
+
+.cover__brand {
+  color: var(--cover-text);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cover__title {
+  margin: auto 0;
+  color: var(--cover-title);
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.cover__author {
+  color: var(--cover-text);
+  font-size: var(--fs-small);
+}
