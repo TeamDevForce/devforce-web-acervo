@@ -1,0 +1,86 @@
+.search {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.search__form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.search__select {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-right: 8px;
+  border-right: 1px solid var(--border);
+  color: var(--text-soft);
+}
+
+.search__select select {
+  padding: 4px 16px 4px 6px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-small);
+  appearance: none;
+  cursor: pointer;
+}
+
+.search__select svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.search__input {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--text-muted);
+}
+
+.search__input input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-body);
+}
+
+.search__suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+}
+
+.search__suggestions button {
+  padding: 3px 8px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--chip);
+  color: var(--text-soft);
+  font: inherit;
+  cursor: pointer;
+}
+
+.search__suggestions button:hover {
+  background: var(--chip-hover);
+}
